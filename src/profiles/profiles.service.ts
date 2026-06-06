@@ -6,4 +6,8 @@ export class ProfilesService {
   findAll() {
     return profiles;
   }
+
+  findOne(id: string) {
+    return profiles.find((p) => p.id === id);
+  }
 }
