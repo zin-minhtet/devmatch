@@ -29,7 +29,7 @@ export class ProfilesController {
 
   @Post()
   create(@Body() createProfileDto: CreateProfileDto) {
-    return { ...createProfileDto };
+    return this.profilesService.create(createProfileDto);
   }
 
   @Put(':id')

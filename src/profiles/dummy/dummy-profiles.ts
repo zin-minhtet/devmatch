@@ -1,6 +1,12 @@
-import { randomUUID } from 'crypto';
+import { randomUUID, UUID } from 'crypto';
 
-export const profiles = [
+export type Profile = {
+  id: UUID;
+  name: string;
+  description: string;
+};
+
+export const profiles: Profile[] = [
   {
     id: randomUUID(),
     name: 'Alex Chen',
